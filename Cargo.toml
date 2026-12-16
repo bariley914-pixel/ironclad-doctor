@@ -1,0 +1,14 @@
+[package]
+name = "ironclad-doctor"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/bariley914-pixel/ironclad-doctor"
+description = "Zero-dependency deterministic system diagnostician, causal problem solver, and situational optimizer for IRONCLAD-01"
+
+[dependencies]
+
+[profile.release]
+opt-level = 2
+strip = true
